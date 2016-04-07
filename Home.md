@@ -14,8 +14,10 @@ This is a simple project to test out AngularJS and other technologies as the pro
 - Add donation button.
 - Add requireJS
 - Add links to specific excersise videos. Currently the links run a search on WikiHow.
-- FadeOut exercises when backspace is run.
+- Fade Out exercises when backspace is hit.
 - Apply all exercise data to a separate json file.
+- Change theme to bootstrap material
+- Create a hybrid android version
 
 ## Potential Todos
 - Apply all exercise data to a database with a Restful API. (Maybe overkill)
