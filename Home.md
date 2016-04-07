@@ -19,6 +19,7 @@ One day I was browsing through Facebook and I saw an image, where you lookup all
 - Apply all exercise data to a separate json file.
 - Change theme to bootstrap material
 - Create a hybrid android version
+- Add Social Media sharing
 
 ## Potential Todos
 - Apply all exercise data to a database with a Restful API. (Maybe overkill)
